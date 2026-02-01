@@ -1,10 +1,9 @@
-
 Install from folder [ly](https://github.com/tr-igem/ekmelily/blob/main/ly)
-the file for the desired [tuning](tunings)
+the file for the desired [tuning](Tunings)
 as well as the main include file "ekmel-main.ily".
 
 Add the following lines near the top of your LilyPond input file,
-with `\include` for the desired [tuning](tunings).
+with `\include` for the desired [tuning](Tunings).
 Everything else is optional and the order of the commands after `\include` is not significant.
 ```
 ekmFont = FONT
