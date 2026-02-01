@@ -18,14 +18,13 @@ Alteration names
 An alteration name is the accidental suffix of a note name
 in the selected language.
 It can be specified as a symbol
-in [user-defined notation styles](user-defined-notation-styles.md)
-and in [commands](additional-commands.md) like `\ekmelic-char`
+in [user-defined notation styles](User-defined-Notation-Styles)
+and in [commands](Additional-Commands) like `\ekmelic-char`
 alternative to a rational number.
 This is useful, in particular, to distinguish enharmonically
 equivalent accidentals.
 
-Note:
-All languages define note names with accidental suffixes,
+Note that all languages define note names with accidental suffixes,
 except for `ktm` in tuning 53.
 
 
@@ -50,8 +49,7 @@ Ekmelily supports the `NoteNames` context and its properties.
 Note names can be drawn in any supported language by setting the
 `printNotesLanguage` property.
 Else, the language selected for music entry is used.
-Accidentals are drawn with the [command](additional-commands.md)
-`\ekmelic-char-text`.
+Accidentals are drawn with the [command](Additional-Commands) `\ekmelic-char-text`.
 
 The format can be specified with the `printAccidentalNames` property.
 The first three values in the following table are equivalent to
