@@ -1,0 +1,102 @@
+- ```
+  \ekmelicOutputSuffix
+  ```
+  Set the name of the selected notation style as the output filename suffix
+  for the current `\book` section.
+
+- ```
+  \ekmelic-style-name
+  ```
+  Draw the name of the selected notation style as markup.
+
+- ```
+  \ekmelic-font-name
+  ```
+  Draw the name of the selected font as markup.
+
+- ```
+  \ekmelic-char ALTERATION
+  ```
+  Draw the accidental of ALTERATION
+  (a rational number or an [alteration name](Languages-and-Note-names#alteration-names))
+  according to the selected notation style as markup.
+
+  Used property:
+  - `font-size` (1)
+
+- ```
+  \ekmelic-char-text ALTERATION
+  ```
+  Draw the accidental of ALTERATION
+  (a rational number or an [alteration name](Languages-and-Note-names#alteration-names))
+  according to the selected notation style as markup,
+  vertically aligned for use outside of staves, like in
+  `NoteNames`, `ChordNames`, trill spanner, figured bass, or function theory text.
+
+  If property `style` is `'chord` the standard accidentals (U+E260 - U+E266)
+  are replaced with the corresponding chord symbols (U+ED60 - U+ED66)
+  and all accidentals are bottom aligned.
+  This is used in `ChordNames`.
+
+  Used properties:
+  - `font-size` (0)
+  - `style` ('())
+
+- ```
+  \ekmelic-elem ELEMENT
+  ```
+  Draw ELEMENT with the selected [font](Fonts) as markup.
+  ELEMENT is a code point (integer), a character literal, a string, or markup.
+  This command is intended to combine glyphs from the selected font
+  with other markup in a [user-defined notation style](User-defined-Notation-Styles).
+
+- ```
+  \ekm-fraction ARG1 ARG2
+  ```
+  Draw a fraction of ARG1 and ARG2 as markup,
+  with a fraction bar according to property `style`:
+  - The default `'()` draws a horizontal bar.
+    This is a variant of LilyPond's `\fraction` but with consistent vertical alignment.
+  - `'slash` draws a diagonal bar.
+  - `'line` draws a solidus (U+002F) with horizontally stacked numbers.
+
+  This command is used by the next two commands.
+
+  Used properties:
+  - `font-size` (0)
+  - `style` ('())
+
+- ```
+  \ekmelic-fraction ALTERATION
+  ```
+  Draw ALTERATION (a rational number) as markup.
+  If the denominator is 1, only the numerator is drawn,
+  else a fraction according to property `style`,
+  and with `fraction-size` relative to the font size unless `style` is `'line`.
+
+  Used properties:
+  - `fraction-size` (0)
+  - `style` ('())
+
+- ```
+  \ekmelic-fraction-small ALTERATION
+  ```
+  Draw ALTERATION (a rational number) as markup like `\ekmelic-fraction`
+  but with a 4 steps smaller fraction size.
+
+- ```
+  \ekmelic-table NATURAL COMPOSITE ORDER
+  ```
+  Draw a table of all accidentals in the selected notation style as markup,
+  including the natural symbol if NATURAL is true,
+  and all composite accidentals if COMPOSITE is true.
+  [Enharmonically equivalent](Languages-and-Note-names#enharmonical-equivalence)
+  accidentals and [special symbols](Special-Symbols) are always ignored.
+  The accidentals are arranged in a row with the respective alteration
+  placed beneath, and sorted by ascending or descending alteration
+  if ORDER is 1 or -1, respectively, or by absolute alteration if ORDER is 2 or -2.
+
+  Used properties:
+  - `font-size` (0)
+  - `width` (4): Horizontal extent for each accidental.
+  - `baseline-skip`: Distance between accidental and alteration.
