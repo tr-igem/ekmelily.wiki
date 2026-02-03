@@ -49,8 +49,8 @@ Tuning <u>N</u> denotes the default style in this tuning.
 | `sims` | Sims | 72 |
 | `om` <sup><a name="b13">[13](#f13)</a></sup> | OpenMusic | 96 |
 | `he` | Extended Helmholtz-Ellis | 5JI |
-| `sag` | Sagittal | 12 19 24 31 36<br><u>48</u> 53 72 <u>96</u> <u>5JI</u> |
-| `msag` <sup><a name="b14">[14](#f14)</a></sup> | Mixed Sagittal | 12 19 24 31 36<br>48 72 96 5JI |
+| `sag` | Sagittal | 12 19 24 31 36 <u>48</u> 53 72 <u>96</u> <u>5JI</u> |
+| `msag` <sup><a name="b14">[14](#f14)</a></sup> | Mixed Sagittal | 12 19 24 31 36 48 72 96 5JI |
 
 See [Lookup Tables](Usage#lookup-tables)
 for all accidentals in the predefined notation styles.
