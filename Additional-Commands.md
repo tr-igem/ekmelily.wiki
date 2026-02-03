@@ -76,7 +76,9 @@ Used properties:
 ```
 \ekmelic-fraction ALTERATION
 ```
-Draw ALTERATION (a rational number) as markup.
+Draw ALTERATION
+(a rational number or an [alteration name](Languages-and-Note-names#alteration-names))
+as markup, ignoring [enharmonical equivalence](Languages-and-Note-names#enharmonical-equivalence).
 If the denominator is 1, only the numerator is drawn,
 else a fraction according to property `style`,
 and with `fraction-size` relative to the font size unless `style` is `'line`.
@@ -89,8 +91,9 @@ Used properties:
 ```
 \ekmelic-fraction-small ALTERATION
 ```
-Draw ALTERATION (a rational number) as markup like `\ekmelic-fraction`
-but with a 4 steps smaller fraction size.
+Draw ALTERATION
+(a rational number or an [alteration name](Languages-and-Note-names#alteration-names))
+as markup like `\ekmelic-fraction` but with a 4 steps smaller fraction size.
 
 
 ```
