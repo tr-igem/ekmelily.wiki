@@ -17,8 +17,7 @@ Alteration names
 
 An alteration name is the accidental suffix of a note name
 in the selected language.
-It can be specified as a symbol
-in [user-defined notation styles](User-defined-Notation-Styles)
+It can be specified as a symbol in [custom notation styles](Custom-Notation-Styles)
 and in [commands](Additional-Commands) like `\ekmelic-char`
 alternative to a rational number.
 This is useful, in particular, to distinguish enharmonically
