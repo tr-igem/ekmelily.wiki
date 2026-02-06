@@ -23,8 +23,8 @@ alternative to a rational number.
 This is useful, in particular, to distinguish enharmonically
 equivalent accidentals.
 
-Note that all languages define note names with accidental suffixes,
-except for `ktm` in tuning 53.
+> All languages define note names with accidental suffixes,
+> except for `ktm` in tuning 53.
 
 
 Enharmonical equivalence
