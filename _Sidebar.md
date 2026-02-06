@@ -5,7 +5,7 @@
 - Notation Styles
   - [Predefined](Predefined-Notation-Styles)
   - [Universal](Universal-Notation-Styles)
-  - [User-defined](User-defined-Notation-Styles)
+  - [Custom](Custom-Notation-Styles)
 - [Special Symbols](Special-Symbols)
 - [Additional Commands](Additional-Commands)
 - [Examples](Examples)
