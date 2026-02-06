@@ -53,7 +53,7 @@ Used properties:
 Draw ELEMENT with the selected [font](Fonts) as markup.
 ELEMENT is a code point (integer), a character literal, a string, or markup.
 This command is intended to combine glyphs from the selected font
-with other markup in a [user-defined notation style](User-defined-Notation-Styles).
+with other markup in a [custom notation style](Custom-Notation-Styles).
 
 
 ```
