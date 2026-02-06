@@ -9,7 +9,7 @@ It currently supports the following tunings:
 - Just intonation: 5-limit JI
 
 It introduces [predefined](Predefined-Notation-Styles)
-and [user-defined](User-defined-Notation-Styles) notation styles.
+and [custom](Custom-Notation-Styles) notation styles.
 Each style describes a set of accidental symbols for the alterations,
 up to the five-quarters-tone at most.
 
