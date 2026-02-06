@@ -1,6 +1,3 @@
-See also the file [user-styles.ly](https://github.com/tr-igem/ekmelily/blob/main/styles/user-styles.ly)
-for further examples of user-defined styles.
-
 - <a name="sims"></a>
   Sets the predefined Sims notation style for 72-EDO,
   selects the English note names,
@@ -14,10 +11,9 @@ for further examples of user-defined styles.
 
 - <a name="myNotation"></a>
   Sets the predefined Stein/Zimmermann notation style (`stz`)
-  for quarter-tones (24-EDO) and modifies it into a user-defined
-  notation style with the Sagittal flat 11 medium diesis down symbol
-  (U+E327) for three-quarter-tones flat,
-  and two sharp symbols (U+E262) for double-sharp.
+  for quarter-tones (24-EDO) and modifies it into a custom notation style
+  with the Sagittal flat 11 medium diesis down symbol (U+E327) for
+  three-quarter-tones flat, and two sharp symbols (U+E262) for double-sharp.
   ```lilypond
   \include "ekmel-24.ily"
   \ekmStyle stz
@@ -163,3 +159,5 @@ for further examples of user-defined styles.
   \ekmUserStyle numeric #`(
     (default ,(markup #:numeric-accidental)))
   ```
+
+> See also [user-styles.ly](https://github.com/tr-igem/ekmelily/blob/main/styles/user-styles.ly).
