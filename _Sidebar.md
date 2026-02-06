@@ -9,3 +9,4 @@
 - [Special Symbols](Special-Symbols)
 - [Additional Commands](Additional-Commands)
 - [Examples](Examples)
+- [Internals](Internals)
