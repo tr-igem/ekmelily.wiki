@@ -90,7 +90,7 @@ An alist of notes and alteration codes mapped onto note names.
 
 > A language defined in the old format cannot use
 > [alteration names](Languages-and-Note-names#alteration-names)
-> e.g. in [user-defined notation styles](User-defined-Notation-Styles).
+> e.g. in [custom notation styles](Custom-Notation-Styles).
 > This applies only to `ktm` in tuning 53.
 
 
