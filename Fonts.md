@@ -18,7 +18,7 @@ or with the command line option
 ```
 
 The glyphs from LilyPond's Emmentaler font can be used with markup in a
-[user-defined notation style](User-defined-Notation-Styles).
+[custom notation style](Custom-Notation-Styles).
 See the example [lilysingle](Examples#lilysingle).
 
 
