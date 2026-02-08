@@ -6,7 +6,7 @@ which can be selected with the command
 If LANGUAGE is not supported by the respective tuning,
 the default language is selected.
 
-See [Lookup Tables](Usage#lookup-tables)
+See [Lookup Tables](Usage#Lookup-Tables)
 for all note names supported by Ekmelily.
 The note names are based on the names for semi- and quarter-tones
 given in LilyPond.
