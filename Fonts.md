@@ -27,23 +27,21 @@ Drawing paths
 
 Ekmelily supports drawing paths instead of font glyphs,
 which allows to produce stand-alone SVG output.
-This requires the Scheme procedure `ekm-path-stencil`
-as it is provided for Ekmelos by the include file
-[ekmelos-paths.ily](https://github.com/tr-igem/ekmelos/blob/main/ly/ekmelos-paths.ily).
 
-A trailing `#` in FONT draws paths,
+A trailing `#` in FONT switches to drawing paths
 which effects all accidentals defined by code point or character literal,
-in particular, all accidentals in the [predefined notation styles](Predefined-Notation-Styles). \
-To draw Ekmelos glyphs as paths,
-add the following lines near the top of your LilyPond input file.
-```
-ekmFont = "Ekmelos#"
-\include "ekmelos-paths.ily"
-...
-```
+in particular, all accidentals in the [predefined notation styles](Predefined-Notation-Styles).
+It includes the file "FNAME-paths.ily" if available,
+where FNAME is the font name in all lowercase.
+This file must provide the Scheme procedure `ekm-path-stencil`.
+
+Such a file can be generated with
+[pathtable.py](https://github.com/tr-igem/ekmelos/blob/main/scripts/pathtable.py).
+See [ekmelos-paths.ily](https://github.com/tr-igem/ekmelos/blob/main/ly/ekmelos-paths.ily).
+for the Ekmelos font.
 
 Note that paths do not support:
 
-- Spaces and other glyphs without a contour
-- Side-bearing
-- Font features like stylistic alternates and ligatures
+- Spaces and other glyphs without a contour.
+- Font features like stylistic alternates and ligatures.
+- Side-bearing.
