@@ -4,18 +4,21 @@
 Set the name of the selected notation style as the output filename suffix
 for the current `\book` section.
 
+----
 
 ```
 \ekmelic-style-name
 ```
 Draw the name of the selected notation style as markup.
 
+----
 
 ```
 \ekmelic-font-name
 ```
 Draw the name of the selected font as markup.
 
+----
 
 ```
 \ekmelic-char ALTERATION
@@ -27,6 +30,7 @@ according to the selected notation style as markup.
 Used property:
 - `font-size` (1)
 
+----
 
 ```
 \ekmelic-char-text ALTERATION
@@ -46,6 +50,7 @@ Used properties:
 - `font-size` (0)
 - `style` ('())
 
+----
 
 ```
 \ekmelic-elem ELEMENT
@@ -55,6 +60,7 @@ ELEMENT is a code point (integer), a character literal, a string, or markup.
 This command is intended to combine glyphs from the selected font
 with other markup in a [custom notation style](Custom-Notation-Styles).
 
+----
 
 ```
 \ekm-fraction ARG1 ARG2
@@ -72,6 +78,7 @@ Used properties:
 - `font-size` (0)
 - `style` ('())
 
+----
 
 ```
 \ekmelic-fraction ALTERATION
@@ -87,6 +94,7 @@ Used properties:
 - `fraction-size` (0)
 - `style` ('())
 
+----
 
 ```
 \ekmelic-fraction-small ALTERATION
@@ -95,6 +103,7 @@ Draw ALTERATION
 (a rational number or an [alteration name](Languages-and-Note-names#alteration-names))
 as markup like `\ekmelic-fraction` but with a 4 steps smaller fraction size.
 
+----
 
 ```
 \ekmelic-table NATURAL COMPOSITE ORDER
