@@ -6,8 +6,8 @@ so that the default accidental is drawn for each alteration.
 | Style | `default` | `leftparen` | `rightparen` |
 |-------|-----------|-------------|--------------|
 | `void` | Nothing (empty markup) | #xE26A | #xE26B
-| `alteration` | Alteration value | `"("` | `")"`
-| `alteration-slash` | Alteration value | `"("` | `")"`
+| `alteration` | Alteration value such as ![alteration example](images/universal-notation-styles-alteration.svg) | `"("` | `")"`
+| `alteration-slash` | Alteration value such as ![alteration-slash example](images/universal-notation-styles-alteration-slash.svg) | `"("` | `")"`
 | `step` | Step of the alteration (integer) | `"("` | `")"`
 
 The special symbols of `void` are also defined in every

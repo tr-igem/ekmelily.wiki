@@ -1,0 +1,25 @@
+<?xml version="1.0" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.2" width="1.0em" viewBox="-0.4439 -1.8287 1.9014 2.1578">
+<style type="text/css">
+<![CDATA[
+* { fill:#336 }
+line { stroke:#336; stroke-linecap:round }
+tspan { white-space:pre }
+@media(prefers-color-scheme:dark) {
+* { fill:#ccf }
+line { stroke:#ccf; stroke-linecap:round }
+}
+]]>
+</style>
+<g transform="translate(-0.4439, -0.8000)">
+<text font-size="1.3860"><tspan>1</tspan>
+</text>
+</g>
+<g transform="translate(0.5699, -0.7498)">
+<line stroke-width="0.1260" x1="-0.6172" y1="0.6172" x2="0.6172" y2="-0.6172"/>
+</g>
+<g transform="translate(0.5699, 0.3291)">
+<text font-size="1.3860"><tspan>4</tspan>
+</text>
+</g>
+</svg>
