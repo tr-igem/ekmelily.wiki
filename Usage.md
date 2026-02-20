@@ -6,7 +6,7 @@ Add the following lines near the top of your LilyPond input file,
 with `\include` for the desired [tuning](Tunings).
 Everything else is optional and the order of the commands after `\include` is not significant.
 ```
-ekmFont = FONT
+ekmFont = "FONT"
 \include "ekmel..."
 \ekmStyle STYLE
 \ekmUserStyle USERSTYLE #'((ALTERATION ELEMENT ...) ...)
@@ -20,7 +20,7 @@ Ekmelily + Esmuflily
 See [Esmuflily](https://github.com/tr-igem/esmuflily)
 for the support of other [SMuFL](http://www.smufl.org "Standard Music Font Layout")
 music symbols (clefs, note heads, flags, etc.)
-and how to combine both, Ekmelily + Esmuflily for a full SMuFL support.
+and how to combine both for a full SMuFL support.
 
 
 Lookup Tables

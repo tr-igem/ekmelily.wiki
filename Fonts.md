@@ -9,12 +9,20 @@ or [Ekmelos](https://github.com/tr-igem/ekmelos) specific optional glyph
 Ekmelily uses Ekmelos by default.
 Another font can be selected, either with the variable preceding the include file
 ```
-ekmFont = FONT
+ekmFont = "FONT"
 ```
 or with the command line option
 (produces a warning "no such internal option" which can be ignored)
 ```
 -dekmfont=FONT
+```
+
+Note that both, Ekmelily and [Esmuflily](https://github.com/tr-igem/esmuflily)
+select a font that way.
+A separate font for accidentals only can be specified
+with the `font-name` property.
+```
+\override Accidental.font-name = #"FONT"
 ```
 
 The glyphs from LilyPond's Emmentaler font can be used with markup in a
