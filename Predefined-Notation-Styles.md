@@ -4,7 +4,6 @@ which can be selected either with the command
 \ekmStyle STYLE
 ```
 or with the command line option
-(produces a warning "no such internal option" which can be ignored)
 ```
 -dekmstyle=STYLE
 ```
