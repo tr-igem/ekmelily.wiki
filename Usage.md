@@ -4,7 +4,7 @@ as well as the main include file "ekmel-main.ily".
 
 Add the following lines near the top of your LilyPond input file,
 with `\include` for the desired [tuning](Tunings).
-Everything else is optional and the order of the commands after `\include` is not significant.
+Everything else is optional.
 ```
 ekmFont = "FONT"
 \include "ekmel..."
