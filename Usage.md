@@ -8,9 +8,9 @@ Everything else is optional.
 ```
 ekmFont = "FONT"
 \include "ekmel..."
+\language "LANGUAGE"
 \ekmStyle STYLE
 \ekmUserStyle USERSTYLE #'((ALTERATION ELEMENT ...) ...)
-\language "LANGUAGE"
 ```
 
 
