@@ -1,4 +1,4 @@
-- <a name="sims"></a>
+- <a id="sims"></a>
   Sets the predefined Sims notation style for 72-EDO,
   selects the English note names,
   and draws the accidentals with the Bravura font.
@@ -9,7 +9,7 @@
   \ekmStyle sims
   ```
 
-- <a name="myNotation"></a>
+- <a id="myNotation"></a>
   Sets the predefined Stein/Zimmermann notation style (`stz`)
   for quarter-tones (24-EDO) and modifies it into a custom notation style
   with the Sagittal flat 11 medium diesis down symbol (U+E327) for
@@ -22,7 +22,7 @@
     (1 #xE262 #xE262))
   ```
 
-- <a name="myNotation-symbols"></a>
+- <a id="myNotation-symbols"></a>
   This is the same example as above but it makes use of the
   corresponding Scheme symbols.
   ```lilypond
@@ -33,7 +33,7 @@
     (,DOUBLE-SHARP #xE262 #xE262))
   ```
 
-- <a name="hewm"></a>
+- <a id="hewm"></a>
   Sets the [HEWM](http://www.tonalsoft.com/enc/h/hewm.aspx)
   (Helmholtz/Ellis/Wolf/Monzo) notation for 72-EDO
   and selects the English note names.
@@ -55,7 +55,7 @@
     (-1/12 #\-))
   ```
 
-- <a name="stockhausen"></a>
+- <a id="stockhausen"></a>
   Sets the notation after Karlheinz Stockhausen for 24-EDO
   with the fractional sharp symbols (U+ED58, U+ED5A),
   and the quarter-tone flat symbol (U+ED59).
@@ -69,7 +69,7 @@
     (-3/4 #xED59 #xE260))
   ```
 
-- <a name="smuflHesse"></a>
+- <a id="smuflHesse"></a>
   Sets a variant of the Hesse notation style for 72-EDO using
   SMuFL characters:
   Gould arrows (U+E27A, U+E27B),
@@ -87,7 +87,7 @@
     (-1/12 #xE47A))
   ```
 
-- <a name="diaQuarter"></a>
+- <a id="diaQuarter"></a>
   Sets the Standard sharp/flat symbols, single thru quintuple,
   like the predefined Diatonic notation style (`dia`)
   but for quarter-tones (24-EDO).
@@ -111,7 +111,7 @@
     (-5/4 #xF61D #xE260))
   ```
 
-- <a name="lilysingle"></a>
+- <a id="lilysingle"></a>
   Sets single glyphs from LilyPond's Emmentaler font for 48-EDO,
   as well as parentheses for cautionary accidentals.
   ±9/8 and ±5/4 are omitted here since they are set automatically
@@ -140,7 +140,7 @@
     (rightparen ,(markup #:musicglyph "accidentals.rightparen")))
   ```
 
-- <a name="numeric"></a>
+- <a id="numeric"></a>
   Sets alteration values instead of accidental symbols
   with the `default` accidental
   in the `void` notation style.
