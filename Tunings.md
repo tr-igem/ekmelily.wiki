@@ -10,7 +10,7 @@ Some languages have alias names (in parentheses).
 | 12 | ekmel-12.ily | `nederlands english deutsch català (catalan) español (espanol) italiano français português (portugues) norsk suomi svenska svenska_ny vlaams` | `std sag msag`
 | 19 | ekmel-19.ily | `nederlands english deutsch català (catalan) español (espanol) italiano français português (portugues) norsk suomi svenska svenska_ny vlaams` | `std sag msag`
 | 24 | ekmel-24.ily | `nederlands english deutsch català (catalan) español (espanol) italiano français português (portugues) norsk suomi svenska svenska_ny vlaams` | `stc stz go stvt arrow sag msag arabic persian four haba bl`
-| arabic | ekmel-arabic.ily <sup><a name="b1">[1](#f1)</a></sup> | `italiano arabic` | `arabic helmakam`
+| arabic | ekmel-arabic.ily <sup><a id="b1">[1](#f1)</a></sup> | `italiano arabic` | `arabic helmakam`
 | 31 | ekmel-31.ily | `nederlands deutsch español (espanol) français italiano português (portugues)` | `std sag msag stz sth`
 | 36 | ekmel-36.ily | `nederlands english deutsch norsk suomi svenska` | `go arrow sag msag wys bos haba`
 | 48 | ekmel-48.ily | `nederlands english deutsch` | `sag msag gostz`
@@ -21,7 +21,7 @@ Some languages have alias names (in parentheses).
 
 ----
 
-1.  <a name="f1"></a>
+1.  <a id="f1"></a>
     "ekmel-arabic.ily" is a variant of "ekmel-24.ily" for Arabic scores,
     like LilyPond's "arabic.ly" and "hel-arabic.ly" but with the correct
     accidentals U+ED30 - U+ED38. It also supports Arabic maqamat (keys).
