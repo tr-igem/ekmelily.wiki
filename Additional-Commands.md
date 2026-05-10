@@ -41,10 +41,14 @@ according to the selected notation style as markup,
 vertically aligned for use outside of staves, like in
 `NoteNames`, `ChordNames`, trill spanner, figured bass, or function theory text.
 
-If property `style` is `'chord` the standard accidentals (U+E260 - U+E266)
-are replaced with the corresponding chord symbols (U+ED60 - U+ED66)
-and all accidentals are bottom aligned.
-This is used in `ChordNames`.
+If property `style` is `'chord` or `'super` a standard accidental (U+E260 - U+E266)
+is replaced with the corresponding chord symbol (U+ED60 - U+ED66)
+and every accidental is bottom aligned.
+If [Esmuflily](https://github.com/tr-igem/esmuflily) is present
+an accidental is replaced with the font specific symbol provided there.
+If `style` is `'super` the superscript (small) variant of the accidental
+is selected if any.
+These styles are used in `ChordNames`.
 
 Used properties:
 - `font-size` (0)
