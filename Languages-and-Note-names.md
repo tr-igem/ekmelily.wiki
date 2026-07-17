@@ -1,6 +1,6 @@
 Each [tuning](Tunings) provides one or more languages for note names,
 which can be selected with the command
-```
+```lilypond
 \language "LANGUAGE"
 ```
 If LANGUAGE is not supported by the respective tuning,
@@ -18,7 +18,7 @@ Alteration names
 An alteration name is the accidental suffix of a note name
 in the selected language.
 It can be specified as a symbol in [custom notation styles](Custom-Notation-Styles)
-and in [commands](Additional-Commands) like `\ekmelic-char`
+and in commands like [\\ekmelic-char](Additional-Commands#ekmelic-char)
 alternative to a rational number.
 This is useful, in particular, to distinguish enharmonically
 equivalent accidentals.
@@ -48,7 +48,7 @@ Ekmelily supports the `NoteNames` context and its properties.
 Note names can be drawn in any supported language by setting the
 `printNotesLanguage` property.
 Else, the language selected for music entry is used.
-Accidentals are drawn with the [command](Additional-Commands) `\ekmelic-char-text`.
+Accidentals are drawn with [\\ekmelic-char-text](Additional-Commands#ekmelic-char-text).
 
 The format can be specified with the `printAccidentalNames` property.
 The first three values in the following table are equivalent to

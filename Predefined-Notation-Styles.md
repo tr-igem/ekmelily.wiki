@@ -1,6 +1,6 @@
 Each [tuning](Tunings) provides one or more predefined notation styles,
 which can be selected either with the command
-```
+```lilypond
 \ekmStyle STYLE
 ```
 or with the command line option
@@ -12,7 +12,8 @@ the default notation style is selected.
 
 All these styles require a SMuFL compliant [font](Fonts).
 All optional glyphs (starting at code point U+F600)
-are private supplements of [Ekmelos](https://github.com/tr-igem/ekmelos). \
+are private supplements of [Ekmelos](https://github.com/tr-igem/ekmelos).
+
 Tuning <u>N</u> denotes the default style in this tuning.
 
 | Style | Name | Tunings |

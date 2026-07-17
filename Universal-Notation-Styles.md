@@ -13,10 +13,11 @@ so that the default accidental is drawn for each alteration.
 The special symbols of `void` are also defined in every
 [predefined notation style](Predefined-Notation-Styles).
 
-Alteration values are drawn with the [command](Additional-Commands)
-`\ekmelic-fraction-small`, with a horizontal or diagonal bar.
+Alteration values are drawn with
+[\\ekmelic-fraction-small](Additional-Commands#ekmelic-fraction-small),
+with a horizontal or diagonal bar.
 
 `alteration`, `alteration-slash`, and `step` use the text font
 selected in LilyPond, not the font selected in Ekmelily.
 
-See the example [numeric](Examples#numeric) which resembles `alteration`.
+See the example [Numeric](Examples#numeric) which resembles `alteration`.

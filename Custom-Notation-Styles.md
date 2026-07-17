@@ -1,6 +1,6 @@
 A new notation style derived from the currently selected style
 can be created with the command
-```
+```lilypond
 \ekmUserStyle USERSTYLE #'(
   (ALTERATION ELEMENT ...)
   ...
@@ -23,7 +23,7 @@ it is also replaced with the new one.
 Therefore, the order of alterations in the definition list can be
 significant, in particular, when a replaced accidental symbol
 is again defined but for another alteration.
-See the example [diaQuarter](Examples#diaQuarter).
+See the example [Diatonic](Examples#diatonic).
 
 ELEMENT is one of the following:
 
@@ -39,4 +39,4 @@ accidental glyphs usually have a zero side-bearing.
 This also applies to the Basic Latin (ASCII) characters in the
 [Ekmelos](https://github.com/tr-igem/ekmelos) font, so that
 `"bb"` is drawn without a padding, but `#\b #\b` with a padding.
-See the example [hewm](Examples#hewm).
+See the example [HEWM](Examples#hewm).

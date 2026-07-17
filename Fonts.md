@@ -8,7 +8,7 @@ or [Ekmelos](https://github.com/tr-igem/ekmelos) specific optional glyph
 
 Ekmelily uses Ekmelos by default.
 Another font can be selected, either with the variable preceding the include file
-```
+```lilypond
 ekmFont = "FONT"
 ```
 or with the command line option
@@ -20,13 +20,13 @@ Note that both, Ekmelily and [Esmuflily](https://github.com/tr-igem/esmuflily)
 select a font that way.
 A separate font for accidentals only can be specified
 with the `font-name` property.
-```
+```lilypond
 \override Accidental.font-name = #"FONT"
 ```
 
 The glyphs from LilyPond's Emmentaler font can be used with markup in a
 [custom notation style](Custom-Notation-Styles).
-See the example [lilysingle](Examples#lilysingle).
+See the example [LilyPond](Examples#lilypond).
 
 
 Drawing paths

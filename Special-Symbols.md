@@ -10,7 +10,7 @@ which are assigned to names instead of alterations.
 The special symbols of all [predefined styles](Predefined-Notation-Styles)
 are equal to the [universal style](Universal-Notation-Styles) `void`. \
 They can be [customized](Custom-Notation-Styles) like accidentals:
-```
+```lilypond
 \ekmUserStyle USERSTYLE #'(
   (default ELEMENT ...)
   (leftparen ELEMENT ...)

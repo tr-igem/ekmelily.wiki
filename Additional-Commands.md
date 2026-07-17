@@ -1,26 +1,31 @@
-```
+## \\ekmelicOutputSuffix
+
+```lilypond
 \ekmelicOutputSuffix
 ```
 Set the name of the selected notation style as the output filename suffix
 for the current `\book` section.
 
-----
 
-```
+## \\ekmelic-style-name
+
+```lilypond
 \ekmelic-style-name
 ```
 Draw the name of the selected notation style as markup.
 
-----
 
-```
+## \\ekmelic-font-name
+
+```lilypond
 \ekmelic-font-name
 ```
 Draw the name of the selected font as markup.
 
-----
 
-```
+## \\ekmelic-char
+
+```lilypond
 \ekmelic-char ALTERATION
 ```
 Draw the accidental of ALTERATION
@@ -30,9 +35,10 @@ according to the selected notation style as markup.
 Used property:
 - `font-size` (1)
 
-----
 
-```
+## \\ekmelic-char-text
+
+```lilypond
 \ekmelic-char-text ALTERATION
 ```
 Draw the accidental of ALTERATION
@@ -54,9 +60,10 @@ Used properties:
 - `font-size` (0)
 - `style` ('())
 
-----
 
-```
+## \\ekmelic-elem
+
+```lilypond
 \ekmelic-elem ELEMENT
 ```
 Draw ELEMENT with the selected [font](Fonts) as markup.
@@ -64,9 +71,10 @@ ELEMENT is a code point (integer), a character literal, a string, or markup.
 This command is intended to combine glyphs from the selected font
 with other markup in a [custom notation style](Custom-Notation-Styles).
 
-----
 
-```
+## \\ekm-fraction
+
+```lilypond
 \ekm-fraction ARG1 ARG2
 ```
 Draw a fraction of ARG1 and ARG2 as markup,
@@ -82,9 +90,10 @@ Used properties:
 - `font-size` (0)
 - `style` ('())
 
-----
 
-```
+## \\ekmelic-fraction
+
+```lilypond
 \ekmelic-fraction ALTERATION
 ```
 Draw ALTERATION
@@ -98,18 +107,20 @@ Used properties:
 - `fraction-size` (0)
 - `style` ('())
 
-----
 
-```
+## \\ekmelic-fraction-small
+
+```lilypond
 \ekmelic-fraction-small ALTERATION
 ```
 Draw ALTERATION
 (a rational number or an [alteration name](Languages-and-Note-names#alteration-names))
 as markup like `\ekmelic-fraction` but with a 4 steps smaller fraction size.
 
-----
 
-```
+## \\ekmelic-table
+
+```lilypond
 \ekmelic-table NATURAL COMPOSITE ORDER
 ```
 Draw a table of all accidentals in the selected notation style as markup,
